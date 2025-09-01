@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Wingman - Dating App Message Helper</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI Wingman</h1>
+            <p>Get help crafting the perfect dating app message</p>
+        </header>
+        
+        <div class="form-container">
+            <div class="input-group">
+                <label for="userProfile">Your Profile (optional):</label>
+                <textarea id="userProfile" placeholder="Briefly describe yourself or your interests..."></textarea>
+            </div>
+            
+            <div class="input-group">
+                <label for="matchProfile">Match's Profile:</label>
+                <textarea id="matchProfile" placeholder="What does their profile say? What are their interests?" required></textarea>
+            </div>
+            
+            <div class="input-group">
+                <label for="conversationContext">Conversation Context (optional):</label>
+                <textarea id="conversationContext" placeholder="Any previous messages or context?"></textarea>
+            </div>
+            
+            <div class="input-group">
+                <label for="tone">Message Tone:</label>
+                <select id="tone">
+                    <option value="friendly">Friendly</option>
+                    <option value="funny">Funny</option>
+                    <option value="flirty">Flirty</option>
+                    <option value="casual">Casual</option>
+                </select>
+            </div>
+            
+            <button id="generateBtn">Generate Message</button>
+        </div>
+        
+        <div class="result-container">
+            <h2>Your Generated Message:</h2>
+            <div id="messageOutput" class="message-output">Your message will appear here...</div>
+            <button id="copyBtn" class="hidden">Copy to Clipboard</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
